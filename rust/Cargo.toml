@@ -8,3 +8,4 @@ crate-type = ["cdylib"]
 
 [dependencies]
 godot = {version = "0.4.2", features=["experimental-threads"]}
+rand = "0.9.2"
